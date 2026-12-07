@@ -4,29 +4,33 @@ title: "Books"
 permalink: /books/
 author_profile: true
 ---
-<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 30px 0; width: 100%;">
-  <div style="aspect-ratio: 3 / 4; display: flex; align-items: center; justify-content: center;">
-    <img src="/images/Dark gothic academia_ The picture of Dorian gray by Oscar Wilde.png" alt="The Picture of Dorian Gray" style="max-width: 100%; max-height: 100%; object-fit: contain;">
-  </div>
-  <div style="aspect-ratio: 3 / 4; display: flex; align-items: center; justify-content: center;">
-    <img src="/images/The Tenant of Wildfell Hall By Anne Bronte _ Meenu Ravi.jpeg" alt="The Tenant of Wildfell Hall" style="max-width: 100%; max-height: 100%; object-fit: contain;">
-  </div>
-  <div style="aspect-ratio: 3 / 4; display: flex; align-items: center; justify-content: center;">
-    <img src="/images/The Strange Case of Dr_Jekyll and Mr.Hyde Book aesthetic.png" alt="The Strange Case of Dr Jekyll and Mr Hyde" style="max-width: 100%; max-height: 100%; object-fit: contain;">
-  </div>
-  <div style="aspect-ratio: 3 / 4; display: flex; align-items: center; justify-content: center;">
-    <img src="/images/Ruthless Villians book aesthetic, moodboard_ Dark romance forced proximity tropes.jpeg" alt="Ruthless Villains" style="max-width: 100%; max-height: 100%; object-fit: contain;">
-  </div>
-  <div style="aspect-ratio: 3 / 4; display: flex; align-items: center; justify-content: center;">
-    <img src="/images/Court of Secrets and Flames by Nina Frost Moodboard_ Fantasy Romance.jpeg" alt="Court of Secrets and Flames" style="max-width: 100%; max-height: 100%; object-fit: contain;">
-  </div>
-  <div style="aspect-ratio: 3 / 4; display: flex; align-items: center; justify-content: center;">
-    <img src="/images/Kingdom of Shadow and Wings moodboard_ Sterling Thorne.png" alt="Kingdom of Shadow and Wings" style="max-width: 100%; max-height: 100%; object-fit: contain;">
-  </div>
-  <div style="aspect-ratio: 3 / 4; display: flex; align-items: center; justify-content: center;">
-    <img src="/images/metamorphosis.png" alt="Metamorphosis" style="max-width: 100%; max-height: 100%; object-fit: contain;">
-  </div>
-  <div style="aspect-ratio: 3 / 4; display: flex; align-items: center; justify-content: center;">
-    <img src="/images/jane.png" alt="Jane Eyre" style="max-width: 100%; max-height: 100%; object-fit: contain;">
-  </div>
+
+<div style="display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin: 30px 0;
+            width: 100%;">
+
+  {% for image in site.static_files %}
+    {% if image.path contains '/images/books/' %}
+      {% if image.extname == '.png' or image.extname == '.jpg' or image.extname == '.jpeg' or image.extname == '.webp' %}
+
+        <div style="aspect-ratio: 3 / 4;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;">
+
+          <img src="{{ image.path | relative_url }}"
+               alt="{{ image.basename }}"
+               loading="lazy"
+               style="max-width: 100%;
+                      max-height: 100%;
+                      object-fit: contain;">
+
+        </div>
+
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+
 </div>

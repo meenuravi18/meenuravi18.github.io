@@ -262,109 +262,147 @@ Pinterest</a></li>
     
       <h1 class="page__title">Talks and presentations</h1>
     
-    Coming soon ...
-<!-- 
+    <style>
 
+.conference-section {
+  background: #f3f1eb;
+  padding: 18px;
+  border-radius: 12px;
+  margin: 20px 0;
+}
 
-  
+.gallery-heading {
+  font-size: 13px;
+  font-weight: 600;
+  color: #625e55;
+  border-bottom: 1px solid #dcd8cf;
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+}
 
+.conference-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  padding: 25px 10px;
+  width: 90%;
+  max-width: none;
+}
 
+.conference-card {
+  flex: 0 0 230px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #a29985;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #cac7b9;
+  color: #333 !important;
+  text-decoration: none !important;
+  box-shadow: 0 4px 4px #00000008;
+  transition: box-shadow 0.2s;
+}
 
+.conference-card:hover {
+  box-shadow: 0 3px 8px #00000015;
+}
 
+.conference-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 0;
+  margin: 0;
+  opacity: 0.7;
+}
 
-<div class="list__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    
-    <h2 class="archive__item-title" itemprop="headline">
+.conference-info {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.conference-info strong {
+  font-size: 19px;
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #38362f;
+}
+
+.conference-info p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #716c62;
+  margin: 8px 0 12px;
+}
+
+.conference-tag {
+  align-self: flex-start;
+  margin-top: auto;
+  font-size: 11px;
+  background: #eae7dc;
+  color: #666052;
+  padding: 3px 8px;
+  border-radius: 3px;
+}
+
+.conference-card:nth-child(1) .conference-tag {
+  background: #e3e8dc;
+}
+
+.conference-card:nth-child(2) .conference-tag {
+  background: #ede5d6;
+}
+
+.conference-card:nth-child(3) .conference-tag {
+  background: #e0e5e8;
+}
+
+</style>
+
+<div class="conference-gallery">
+
+  <a class="conference-card"
+     href="/files/SIGSPATIAL_Presentation_2025%20(1).pdf"
+     target="_blank" rel="noopener">
+    <img src="/images/veg.jpeg"
+         alt="SIGSPATIAL presentation">
+    <div class="conference-info">
+      <strong>ACM SIGSPATIAL 2025</strong>
+      <p>MVeLMA: Multimodal Vegetation Loss Modeling Architecture for
+Predicting Post-fire Vegetation Loss</p>
       
-        <a href="http://localhost:4000/talks/2014-03-01-talk-3" rel="permalink">Conference Proceeding talk 3 on Relevant Topic in Your Field
-</a>
+    </div>
+  </a>
+
+  <a class="conference-card"
+     href="/files/CIKM2026.pdf"
+     target="_blank" rel="noopener">
+    <img src="/images/map.jpeg"
+         alt="CIKM presentation">
+    <div class="conference-info">
+      <strong>ACM CIKM 2026</strong>
+      <p>GeoRisk-RAG: A Hierarchy-Aware Risk Framework for Improving RAG Reliability through Selective Answering</p>
       
-    </h2>
-    
-    <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> March 01, 2014</p>
-    <p class="archive__item-excerpt" itemprop="description">Conference proceedings talk, Testing Institute of America 2014 Annual Conference,  Los Angeles, CA, USA 
-    <p class="archive__item-excerpt" itemprop="description"><p>This is a description of your conference proceedings talk, note the different field in type. You can put anything in this field.</p>
-</p>
-  </article>
+    </div>
+  </a>
+
+  <a class="conference-card"
+     href="/files/FLLM2026_Ravi_Li_Lu.pdf.pdf"
+     target="_blank" rel="noopener">
+    <img src="/images/geo.png"
+         alt="FLLM presentation">
+    <div class="conference-info">
+      <strong>IEEE FLLM 2026</strong>
+      <p>From Fixed to Local: Investigating Geomorphologic Landform Representations in Large Language Modelss</p>
+      
+    </div>
+  </a>
+
 </div>
-
-
-  
-
-
-
-
-
-<div class="list__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    
-    <h2 class="archive__item-title" itemprop="headline">
-      
-        <a href="http://localhost:4000/talks/2014-02-01-talk-2" rel="permalink">Talk 2 on Relevant Topic in Your Field
-</a>
-      
-    </h2>
-    
-    <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> February 01, 2014</p>
-    <p class="archive__item-excerpt" itemprop="description">Talk, London School of Testing,  London, UK 
-    <p class="archive__item-excerpt" itemprop="description"><p><a href="http://example2.com">More information here</a></p>
-
-</p>
-  </article>
-</div>
-
-
-  
-
-
-
-
-
-<div class="list__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    
-    <h2 class="archive__item-title" itemprop="headline">
-      
-        <a href="http://localhost:4000/talks/2013-03-01-tutorial-1" rel="permalink">Tutorial 1 on Relevant Topic in Your Field
-</a>
-      
-    </h2>
-    
-    <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> March 01, 2013</p>
-    <p class="archive__item-excerpt" itemprop="description">Tutorial, UC-Berkeley Institute for Testing Science,  Berkeley, CA, USA 
-    <p class="archive__item-excerpt" itemprop="description"><p><a href="http://exampleurl.com">More information here</a></p>
-
-</p>
-  </article>
-</div>
-
-
-  
-
-
-
-
-
-<div class="list__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    
-    <h2 class="archive__item-title" itemprop="headline">
-      
-        <a href="http://localhost:4000/talks/2012-03-01-talk-1" rel="permalink">Talk 1 on Relevant Topic in Your Field
-</a>
-      
-    </h2>
-    
-    <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> March 01, 2012</p>
-    <p class="archive__item-excerpt" itemprop="description">Talk, UC San Francisco, Department of Testing,  San Francisco, CA, USA 
-    <p class="archive__item-excerpt" itemprop="description"><p>This is a description of your talk, which is a markdown file that can be all markdown-ified like any other post. Yay markdown!</p>
-</p>
-  </article>
-</div>
-
- -->
-
   </div>
 </div>
 
